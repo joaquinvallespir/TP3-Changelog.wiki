@@ -1,2 +1,3 @@
+# Gawr Gura: Senpai Taxer
+# Version 1.0.0
 
-Gawr Gura: Senpai Taxer
