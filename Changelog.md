@@ -4,6 +4,16 @@
 
 ## **Armas**
 
+### Tridente Celeste
+
+### Tridente Rojo
+
+### Cetro
+
+### Coletazo
+
+
+
 ## **Enemigos**
 
 ### **Reloj Azul**
