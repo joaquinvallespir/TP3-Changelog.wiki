@@ -1,3 +1,17 @@
-# Gawr Gura: Senpai Taxer
-# Version 1.0.0
+# **Gawr Gura: Senpai Taxer**
+# **Version 1.0.**
+## **Jugador**
 
+## **Armas**
+
+## **Enemigos**
+
+### **Reloj Azul**
+* Reducido el tamaño de la explosión de muerte en un 50%
+* Reducido el brillo de los VFX en un 35%
+
+### **Reloj Dorado**
+* Reducido el tamaño de la explosión de muerte en un 50%
+* Reducido el brillo de los VFX en un 35%
+
+### **Kronii**
