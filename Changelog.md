@@ -24,4 +24,8 @@
 * Reducido el tamaño de la explosión de muerte en un 50%
 * Reducido el brillo de los VFX en un 35%
 
+### **Engranaje**
+
+### **Aguja**
+
 ### **Kronii**
