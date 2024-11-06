@@ -2,7 +2,7 @@
 # **Version 1.0.0**
 
 ## **Menu Principal**
-* Agregado Botón de Selección de nivel (Texto, Arte, lleva a la pantalla de Selección de nivel)
+* Agregado Botón de Selección de nivel (Texto, Arte, Animación de Highlight, lleva a la pantalla de Selección de nivel)
 * Agregada Imagen de fondo (M_Wallpaper)
 
 ## **Menu de Opciones**
@@ -12,9 +12,12 @@
 
 ## **Menu de Selección de Nivel**
 * Agregada Pantalla de selección de nivel
-* Agregado Botón de Nivel 1 (Imágen, Texto, Inicia el nivel 1)
-* Agregado Botón de Nivel 2 (Imágen, Texto, Inicia el nivel 2, se pone monocrómatica la imágen y la función desactivada hasta que se complete el Nivel 1)
-* Agregado Botón de volver atrás (Texto, Arte, lleva al menú principal)
+* Agregado Botón de Nivel 1 (Imágen, Texto, Animación de Highlight, Inicia el nivel 1)
+* Agregado Botón de Nivel 2 (Imágen, Texto, Animación de Highlight, Inicia el nivel 2, se pone monocrómatica la imágen y la función desactivada hasta que se complete el Nivel 1)
+* Agregado Botón de volver atrás (Texto, Arte, Animación de Highlight, lleva al menú principal)
+
+## Menu de Pausa
+* Agregado Botón de Opciones (Texto, Arte, Animación de Highlight, lleva a la pantalla de Opciones)
 
 ## **Jugador**
 
