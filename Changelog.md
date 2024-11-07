@@ -222,12 +222,15 @@
 * Agregado **Spawner de Enemigos**
 * Agregado **Rotación de Enemigos** (15 Relojes Azules, 12 Relojes Rojos, 17 Engranajes)
 * Eliminada **Kronii** (Movida al Nivel 4)
+* Agregado **Texturas** (T_Wall2Tx, T_Ceil2Tx, T_Stair2Tx, T_Platform2Tx, T_Floor2Tx)
 
 ### **Nivel 3**
 * Agregado **Cetro**
 * Agregado **Salida** (Límite de Puntos: 19500)
 * Agregado **Spawner de Enemigos**
 * Agregado **Rotación de Enemigos** (15 Relojes Amarillos, 17 Relojes Rojos, 20 Engranajes, 25 Agujas)
+* Agregado **Texturas** (T_Wall3Tx, T_Ceil3Tx, T_Stair3Tx, T_Platform3Tx, T_Floor3Tx)
 
 ### **Nivel 4**
 * Agregado **Kronii**
+* Agregado **Texturas** (T_Wall4Tx, T_Ceil4Tx, T_Stair4Tx, T_Platform4Tx, T_Floor4Tx)
