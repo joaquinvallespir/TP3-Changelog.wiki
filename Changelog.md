@@ -29,30 +29,37 @@
 * Agregado **Tecla Asignada Disparo Primario** (Texto, Muestra la tecla asignada a esa acción)
 * Agregado **Botón de Asignación Disparo Secundario** (Permite modificar la tecla con la que se realiza esa acción)
 * Agregado **Tecla Asignada Disparo Secundario** (Texto, Muestra la tecla asignada a esa acción)
-* Agregado **Botón de Asignación Cetro** (Permite modificar la tecla con la que se realiza esa acción)
-* Agregado **Tecla Asignada Cetro** (Texto, Muestra la tecla asignada a esa acción)
-* Agregado **Botón de Asignación Tridente** (Permite modificar la tecla con la que se realiza esa acción)
-* Agregado **Tecla Asignada Tridente** (Texto, Muestra la tecla asignada a esa acción)
+* Agregado **Botón de Asignación Cambiar Arma** (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado **Tecla Asignada Cambiar Arma** (Texto, Muestra la tecla asignada a esa acción)
 * Agregado **Botón de Asignación Coletazo** (Permite modificar la tecla con la que se realiza esa acción)
 * Agregado **Tecla Asignada Coletazo** (Texto, Muestra la tecla asignada a esa acción)
 * Agregado **Botón de Asignación Transformación** (Permite modificar la tecla con la que se realiza esa acción)
 * Agregado **Tecla Asignada Transformación** (Texto, Muestra la tecla asignada a esa acción)
+* Agregado **Botón de Asignación Usar** (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado **Tecla Asignada Usar** (Texto, Muestra la tecla asignada a esa acción)
 
 ## **Menu de Selección de Nivel**
 * Agregada **Pantalla de selección de nivel**
 * Agregado **Botón de Nivel 1** (Imágen, Texto, Animación de Highlight, Inicia el nivel 1)
 * Agregado **Botón de Nivel 2** (Imágen, Texto, Animación de Highlight, Inicia el nivel 2, se pone monocrómatica la imágen y la función desactivada hasta que se complete el Nivel 1)
+* Agregado **Botón de Nivel 3** (Imágen, Texto, Animación de Highlight, Inicia el nivel 3, se pone monocrómatica la imágen y la función desactivada hasta que se complete el Nivel 2)
+* Agregado **Botón de Nivel 4** (Imágen, Texto, Animación de Highlight, Inicia el nivel 4, se pone monocrómatica la imágen y la función desactivada hasta que se complete el Nivel 3)
 * Agregado **Botón de volver atrás** (Texto, Arte, Animación de Highlight, lleva al menú principal)
 
 ## **Menu de Pausa**
 * Agregado **Botón de Opciones** (Texto, Arte, Animación de Highlight, lleva a la pantalla de Opciones)
 
 ## **HUD**
-* Modificado posición de la Cuenta Atrás (Ahora aparece centrada en la pantalla)
-* Agregado slots de armas (Muestra qué armas tiene el jugador)
-* Agregado ícono de Coletazo (Se ilumina si el Coletazo está listo para usar, se pone monocromático si el Coletazo se encuentra en Cooldown)
+* Modificado **Posición de la Cuenta Atrás** (Ahora aparece centrada en la pantalla)
+* Agregado **Slots de armas** (Muestra qué armas tiene el jugador, Arte)
+* Agregado **Contador de Munición Azul** (Muestra la cantidad de Munición Azul que posee el jugador, Arte, Texto)
+* Agregado **ícono de Coletazo** (Se ilumina si el Coletazo está listo para usar, se pone monocromático si el Coletazo se encuentra en Cooldown, Arte)
 
 ## **Jugador**
+* Agregado **Coletazo** (Tecla: CTRL, Activa el Coletazo)
+* Agregado **Usar** (Tecla: E, Interactúa con el objeto dentro de su AOE)
+* Agregado **Cambiar Arma** (Tecla: Q, Alterna entre el Tridente y el Cetro)
+* Agregado **Recolección de Items** (Recolecta Items al colisionar con ellos)
 
 ### **Dash**
 * Cambiado **Comportamiento** (Ahora Desplaza al jugador en la última dirección en la que se estaba moviendo 30 unidades en 0.3 segundos)
@@ -83,7 +90,7 @@
 * Agregado **Ataque Secundario** (Spawnea una nube directamente arriba del jugador de la que caen 5 disparos por segundo desde posiciones aleatorias de la nube, duración: 10 segundos, modelo: M_Cloud, daño: 1 por disparo)
 * Agregado **Animación de Ataque primario**
 * Agregado **Animación de Ataque Secundario**
-* Agregado** Animación de Aparición de Nube**
+* Agregado **Animación de Aparición de Nube**
 * Agregado **Animación de Nube**
 * Agregado **Animación de Disipación de Nube**
 * Agregado **Animación de Transición a Cetro Rojo**
@@ -111,7 +118,7 @@
 
 ### **Reloj Azul**
 * Modificado **Animación de muerte** (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
-* Arreglado **Bug** ((La animación de movimiento ahora loopea de forma correcta)
+* Arreglado **Bug** (La animación de movimiento ahora loopea de forma correcta)
 * Cambiado **Puntos** (Otorga 200 puntos al jugador luego de morir)
 * Cambiado **vida** (2 -> 4)
 * Cambiado **Ataque a distancia** (Ahora dispara 3 tiros en forma de cono)
@@ -125,7 +132,7 @@
 * Modificado **Animación de muerte** (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado **Bug** (La animación de movimiento ahora loopea de forma correcta)
 * Cambiado **Puntos** (Otorga 400 puntos al jugador luego de morir)
-* Cambiado **Vida **(3 -> 5)
+* Cambiado **Vida** (3 -> 5)
 * Agregado **Drop de Munición Azul** (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
 * Agregado **Animación de Stun** (El enemigo se queda estático durante 2 segundos)
 * Agregado **Efecto de partículas de Stun** (Textura: T_StunParticle)
@@ -187,11 +194,40 @@
 * Cambiado **Comportamiento de Movimiento** (Ahora inflige daño al jugador si colisiona con él mientras se mueve, Daño: 30)
 * Agregado **Animación de muerte**
 * Agregado **Propiedad: Inmunidad al Stun** (Este enemigo no se queda estático tras recibir un Stun)
-* Cambiado** Vida** (50 -> 150)
+* Cambiado **Vida** (50 -> 150)
 
+## **Items**
 
+### **Munición Azul**
+* Agregado **Munición Azul** (Otorga +1 de Munición Azul al ser recolectado, Modelo: M_BlueAmmo, Textura: T_BlueAmmoTx, Sonido: PickUp)
+
+## **Objetos**
+
+### **Cetro**
+* Agregado **Cetro** (Modelo: M_BuyScepter, Textura: M_BuyScepterTx)
+* Agregado **Interactuar** (Otorga al jugador el Cetro a cambio de 5000 puntos al interactuar con el, Radio: 5 unidades, Sonido: Sale)
+* Agregado **Animación de Compra**
 
 ## **Niveles**
 
 ### **Nivel 1**
-* Arreglado **Bug** (Los disparos ya no atraviesan la estructura de la salida)
+* Arreglado **Bug** (Los disparos ya no atraviesan la plataforma de la salida)
+* Aumentado **Límite de puntos de la salida** (5000 -> 7000)
+* Agregado **Texturas** (T_WallTx, T_CeilTx, T_StairTx, T_PlatformTx, T_FloorTx)
+* Agregado **Pilares** (Modelo: M_Pillar, T_PillarTx)
+
+### **Nivel 2**
+* Agregado **Cetro**
+* Agregado **Salida** (Límite de Puntos: 12500)
+* Agregado **Spawner de Enemigos**
+* Agregado **Rotación de Enemigos** (15 Relojes Azules, 12 Relojes Rojos, 17 Engranajes)
+* Eliminada **Kronii** (Movida al Nivel 4)
+
+### **Nivel 3**
+* Agregado **Cetro**
+* Agregado **Salida** (Límite de Puntos: 19500)
+* Agregado **Spawner de Enemigos**
+* Agregado **Rotación de Enemigos** (15 Relojes Amarillos, 17 Relojes Rojos, 20 Engranajes, 25 Agujas)
+
+### **Nivel 4**
+* Agregado **Kronii**
