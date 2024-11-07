@@ -66,7 +66,6 @@
 * Agregado animación de cambio de arma
 * Cambiada la Textura del Disparo Básico (Tx_BlueShot)
 
-
 ### Tridente Rojo
 * Agregado Tridente Rojo (Reemplaza al Tridente Celeste al estar transformado en la forma roja, Modelo: M_RedTrident, Textura: T_RedTx)
 * Cambiado Ataque primario (Realiza un corte en horizontal en cono delante del jugador, rango de 15 unidades de largo por 40 de ancho, daño: 2, curación: +1 de vida por cada enemigo alcanzado, delay 0.5 segundos)
@@ -103,8 +102,6 @@
 * Agregado Animación de ataque
 * Agregado VFX de Área de daño
 * Agregado Cooldown de reactivación de ataque (5 segundos)
-
-
 
 ## **Enemigos**
 
