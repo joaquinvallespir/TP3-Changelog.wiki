@@ -68,7 +68,7 @@
 
 
 ### Tridente Rojo
-* Agregado Tridente Rojo (Reemplaza al Tridente Celeste al estar transformado en la forma roja, Modelo: M_RedTrident, Textura: M_RedTx)
+* Agregado Tridente Rojo (Reemplaza al Tridente Celeste al estar transformado en la forma roja, Modelo: M_RedTrident, Textura: T_RedTx)
 * Cambiado Ataque primario (Realiza un corte en horizontal en cono delante del jugador, rango de 15 unidades de largo por 40 de ancho, daño: 2, curación: +1 de vida por cada enemigo alcanzado, delay 0.5 segundos)
 * Agregado Animación de ataque primario
 * Agregado Ataque Secundario (Realiza un estocada delante del jugador, rango de 45 unidades de largo por 4 de ancho, daño: 3, curación: +2 de vida por cada enemigo, alcanzado, delay 0.75 segundos) 
@@ -77,9 +77,9 @@
 * Agregado animación de cambio de arma
 
 ### Cetro Azul
-* Agregado Cetro Azul (Modelo: M_BlueScepter, Textura: M_BlueSpTx)
+* Agregado Cetro Azul (Modelo: M_BlueScepter, Textura: T_BlueSpTx)
 * Agregado Limite de munición (Munición Azul: 8)
-* Agregado Ataque Primario (Dispara un Relámpago que Stunea a los enemigos y se encadena a 4 enemigos adyacentes en un rango de 8 unidades del último enemigo golpeado, Consume 3 de munición, Daño: 0.5, delay, 1.20 segundos, Modelo: M_Thunder, Textura: M_ThunTx)
+* Agregado Ataque Primario (Dispara un Relámpago que Stunea a los enemigos y se encadena a 4 enemigos adyacentes en un rango de 8 unidades del último enemigo golpeado, Consume 3 de munición, Daño: 0.5, delay, 1.20 segundos, Modelo: M_Thunder, Textura: T_ThunTx)
 * Agregado Ataque Secundario (Spawnea una nube directamente arriba del jugador de la que caen 5 disparos por segundo desde posiciones aleatorias de la nube, duración: 10 segundos, modelo: M_Cloud, daño: 1 por disparo)
 * Agregado Animación de Ataque primario
 * Agregado Animación de Ataque Secundario
@@ -90,9 +90,9 @@
 * Agregado animación de cambio de arma
 
 ### Cetro Rojo
-* Agregado Cetro Rojo (Modelo: M_RedScepter, Textura: M_RedSpTx)
-* Agregado Ataque Primario (Realiza un ataque delante del jugador que hace daño al enemigo más cercano al jugador que se encuentre dentro del rango, rango 3 unidades de largo por 3 de ancho, daño: 5, curación: +3 de vida, delay: 1.45 segundos)
-* Agregado Ataque Secundario
+* Agregado Cetro Rojo (Modelo: M_RedScepter, Textura: T_RedSpTx)
+* Agregado Ataque Primario (Realiza un ataque delante del jugador que hace daño al enemigo más cercano al jugador que se encuentre dentro del rango, rango 3 unidades de largo por 3 de ancho, daño: 4, curación: +3 de vida, delay: 0.30 segundos)
+* Agregado Ataque Secundario (Realiza un ataque delante del jugador que hace daño al enemigo más cercano al jugador que se encuentre dentro del rango, rango 6 unidades de largo por 6 de ancho, daño: 7, curación: +5 de vida, delay: 1.40 segundos)
 * Agregado Animación de ataque primario
 * Agregado Animación de ataque secundario
 * Agregado Animación de Transición a Cetro Azul
@@ -109,41 +109,62 @@
 ## **Enemigos**
 
 ### **Reloj Azul**
-* Modificado Explosión de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
+* Modificado Animación de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado bug: La animación de movimiento ahora loopea de forma correcta
-* Cambiado valor de vida 2 -> 4
+* Cambiado valor de vida: 2 -> 4
 * Cambiado Ataque a distancia (Ahora dispara 3 tiros en forma de cono)
 * Cambiado Velocidad de ataque (Ahora dispara cada 2 segundos)
 * Agregado Drop de Munición Azul (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
 * Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
-* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
+* Agregado Efecto de partículas de Stun (Textura: T_StunParticle)
+* Reducida Velocidad de movimiento: 10 -> 6
 
 ### **Reloj Rojo**
-* Modificado Explosión de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
+* Modificado Animación de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado bug: La animación de movimiento ahora loopea de forma correcta
-* Cambiado valor de vida 3 -> 5
+* Cambiado valor de vida: 3 -> 5
 * Agregado Drop de Munición Azul (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
 * Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
-* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
+* Agregado Efecto de partículas de Stun (Textura: T_StunParticle)
+* Reducida Velocidad de movimiento: 10 -> 6
 
 ### **Reloj Dorado**
-* Modificado Explosión de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
+* Modificado Animación de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado bug: La animación de movimiento ahora loopea de forma correcta
-* Cambiado valor de vida 2 -> 3
+* Cambiado valor de vida: 2 -> 3
 * Agregado Drop de Munición Azul (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
 * Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
-* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
+* Agregado Efecto de partículas de Stun (Textura: T_StunParticle)
+* Reducida Velocidad de movimiento: 10 -> 6
 
 ### **Ataque de Reloj**
 * Reducido el brillo en un 35%
 
 ### **Engranaje**
+* Agregado Comportamiento (persigue al jugador, daña al jugador al colisionar con él)
+* Agregado Velocidad de movimiento (10)
+* Agregado Vida (2)
+* Agregado Daño (5)
+* Agregado Modelo (M_Gear)
+* Agregado Textura (T_GearTx)
 * Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
-* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
+* Agregado Efecto de partículas de Stun (Textura: T_StunParticle)
+* Agregado Animación de Movimiento
+* Agregado Animación de Muerte
+
 
 ### **Aguja**
+* Agregado Comportamiento Stall (Se queda estático durante 0.5 segundos, registra la última posición del jugador)
+* Agregado Comportamiento Flight (Vuela en dirección a la última posición registrada del jugador durante 2 segundos, daña al jugador al colisionar con él)
+* Agregado Velocidad de movimiento (17)
+* Agregado Vida (1)
+* Agregado Daño (3)
+* Agregado Modelo (M_Hand)
+* Agregado Textura (T_HandTx)
 * Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
-* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
+* Agregado Efecto de partículas de Stun (Textura: T_StunParticle)
+* Agregado Animación de Movimiento
+* Agregado Animación de Muerte
 
 ### **Kronii**
 *Agregado animación de movimiento
