@@ -54,6 +54,9 @@
 
 ## **Jugador**
 
+### Dash
+* 
+
 ## **Armas**
 
 ### Tridente Celeste
@@ -61,13 +64,14 @@
 * Agregado VFX de disparo
 * Agregado animación de transición a Tridente Rojo
 * Agregado animación de cambio de arma
+* Cambiada la Textura del Disparo Básico (Tx_BlueShot)
 
 
 ### Tridente Rojo
 * Agregado Tridente Rojo (Reemplaza al Tridente Celeste al estar transformado en la forma roja, Modelo: M_RedTrident, Textura: M_RedTx)
-* Agregado Ataque primario (Realiza un corte en horizontal en cono delante del jugador con rango de 15 unidades, hace 2 de daño, cura +1 de vida por cada enemigo alcanzado, delay 0.5 segundos)
+* Cambiado Ataque primario (Realiza un corte en horizontal en cono delante del jugador, rango de 15 unidades de largo por 40 de ancho, daño: 2, curación: +1 de vida por cada enemigo alcanzado, delay 0.5 segundos)
 * Agregado Animación de ataque primario
-* Agregado Ataque Secundario (Realiza un estocada delante del jugador con rango de 45 unidades, hace 3 de daño, cura +2 de vida por cada enemigo, alcanzado, delay 0.75 segundos)
+* Agregado Ataque Secundario (Realiza un estocada delante del jugador, rango de 45 unidades de largo por 4 de ancho, daño: 3, curación: +2 de vida por cada enemigo, alcanzado, delay 0.75 segundos) 
 * Agregado Animación de ataque primario
 * Agregado animación de transición a Tridente Celeste
 * Agregado animación de cambio de arma
@@ -76,23 +80,26 @@
 * Agregado Cetro Azul (Modelo: M_BlueScepter, Textura: M_BlueSpTx)
 * Agregado Limite de munición (Munición Azul: 8)
 * Agregado Ataque Primario (Dispara un Relámpago que Stunea a los enemigos y se encadena a 4 enemigos adyacentes en un rango de 8 unidades del último enemigo golpeado, Consume 3 de munición, Daño: 0.5, delay, 1.20 segundos, Modelo: M_Thunder, Textura: M_ThunTx)
-* Agregado Ataque Secundario 
-* Agregado Animación de ataque primario
+* Agregado Ataque Secundario (Spawnea una nube directamente arriba del jugador de la que caen 5 disparos por segundo desde posiciones aleatorias de la nube, duración: 10 segundos, modelo: M_Cloud, daño: 1 por disparo)
+* Agregado Animación de Ataque primario
+* Agregado Animación de Ataque Secundario
+* Agregado Animación de Aparición de Nube
+* Agregado Animación de Nube
+* Agregado Animación de Disipación de Nube
 * Agregado Animación de Transición a Cetro Rojo
 * Agregado animación de cambio de arma
-
-
 
 ### Cetro Rojo
 * Agregado Cetro Rojo (Modelo: M_RedScepter, Textura: M_RedSpTx)
-* Agregado Ataque Primario
+* Agregado Ataque Primario (Realiza un ataque delante del jugador que hace daño al enemigo más cercano al jugador que se encuentre dentro del rango, rango 3 unidades de largo por 3 de ancho, daño: 5, curación: +3 de vida, delay: 1.45 segundos)
 * Agregado Ataque Secundario
 * Agregado Animación de ataque primario
-* Agregado Animación de Transición a Cetro Rojo
-* Agregado animación de cambio de arma
+* Agregado Animación de ataque secundario
+* Agregado Animación de Transición a Cetro Azul
+* Agregado Animación de cambio de arma
 
 ### Coletazo
-* Agregado Ataque especial Coletazo (Realiza daño en área con radio de 5 unidades alrededor del jugador, Modelo: M_SharkTail)
+* Agregado Ataque especial Coletazo (Realiza daño en área con radio de 5 unidades alrededor del jugador, Daño: 1.5, Modelo: M_SharkTail)
 * Agregado Animación de ataque
 * Agregado VFX de Área de daño
 * Agregado Cooldown de reactivación de ataque (5 segundos)
