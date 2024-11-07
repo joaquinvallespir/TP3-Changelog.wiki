@@ -1,4 +1,5 @@
 # **Gawr Gura: Senpai Taxer**
+
 # **Version 1.0.0**
 
 ## **Menu Principal**
@@ -9,6 +10,33 @@
 * Agregado Slider de Volumen Master (Modifica el nivel de sonido de todos los tipos de sonidos)
 * Agregado Slider de Volumen SFX (Modifica el nivel de sonido de los SFX)
 * Agregado Slider de Volumen Music (Modifica el nivel de sonido de la música)
+* Agregado Botón de Controles (Texto, Arte, Animación de Highlight, lleva a la pantalla de Controles
+
+## **Menu de Controles**
+* Agregado Botón de Cancelar (Texto, Arte, Animación de Highlight, lleva al menú de opciones sin guardar cambios)
+* Agregado Botón de Aplicar (Texto, Arte, Animación de Highlight, lleva al menú de opciones guardando cambios)
+* Agregado Botón de Asignación Adelante (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Adelante (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Atrás (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Atrás (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Izquierda (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Izquierda (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Derecha (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Derecha (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Dash (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Dash (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Disparo Primario (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Disparo Primario (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Disparo Secundario (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Disparo Secundario (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Cetro (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Cetro (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Tridente (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Tridente (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Coletazo (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Coletazo (Texto, Muestra la tecla asignada a esa acción)
+* Agregado Botón de Asignación Transformación (Permite modificar la tecla con la que se realiza esa acción)
+* Agregado Tecla Asignada Transformación (Texto, Muestra la tecla asignada a esa acción)
 
 ## **Menu de Selección de Nivel**
 * Agregada Pantalla de selección de nivel
@@ -19,12 +47,12 @@
 ## Menu de Pausa
 * Agregado Botón de Opciones (Texto, Arte, Animación de Highlight, lleva a la pantalla de Opciones)
 
-## **Jugador**
-
 ## **HUD**
 * Modificado posición de la Cuenta Atrás (Ahora aparece centrada en la pantalla)
 * Agregado slots de armas (Muestra qué armas tiene el jugador)
 * Agregado ícono de Coletazo (Se ilumina si el Coletazo está listo para usar, se pone monocromático si el Coletazo se encuentra en Cooldown)
+
+## **Jugador**
 
 ## **Armas**
 
@@ -47,11 +75,13 @@
 ### Cetro Azul
 * Agregado Cetro Azul (Modelo: M_BlueScepter, Textura: M_BlueSpTx)
 * Agregado Limite de munición (Munición Azul: 8)
-* Agregado Ataque Primario
-* Agregado Ataque Secundario
+* Agregado Ataque Primario (Dispara un Relámpago que Stunea a los enemigos y se encadena a 4 enemigos adyacentes en un rango de 8 unidades del último enemigo golpeado, Consume 3 de munición, Daño: 0.5, delay, 1.20 segundos, Modelo: M_Thunder, Textura: M_ThunTx)
+* Agregado Ataque Secundario 
 * Agregado Animación de ataque primario
 * Agregado Animación de Transición a Cetro Rojo
 * Agregado animación de cambio de arma
+
+
 
 ### Cetro Rojo
 * Agregado Cetro Rojo (Modelo: M_RedScepter, Textura: M_RedSpTx)
@@ -72,32 +102,43 @@
 ## **Enemigos**
 
 ### **Reloj Azul**
-* Reducido el tamaño de la explosión de muerte en un 50%
-* Reducido el brillo de los VFX en un 35%
+* Modificado Explosión de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado bug: La animación de movimiento ahora loopea de forma correcta
 * Cambiado valor de vida 2 -> 4
 * Cambiado Ataque a distancia (Ahora dispara 3 tiros en forma de cono)
 * Cambiado Velocidad de ataque (Ahora dispara cada 2 segundos)
 * Agregado Drop de Munición Azul (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
+* Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
+* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
 
 ### **Reloj Rojo**
-* Reducido el tamaño de la explosión de muerte en un 50%
-* Reducido el brillo de los VFX en un 35%
+* Modificado Explosión de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado bug: La animación de movimiento ahora loopea de forma correcta
 * Cambiado valor de vida 3 -> 5
 * Agregado Drop de Munición Azul (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
+* Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
+* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
 
 ### **Reloj Dorado**
-* Reducido el tamaño de la explosión de muerte en un 50%
-* Reducido el brillo de los VFX en un 35%
+* Modificado Explosión de muerte (Reducido el tamaño en un 50%, reducido el brillo en un 35%, Agregado instancia final de FadeOut)
 * Arreglado bug: La animación de movimiento ahora loopea de forma correcta
 * Cambiado valor de vida 2 -> 3
 * Agregado Drop de Munición Azul (Ahora tiene chance de 15% de soltar un item de Munición Azul al ser matados con el Cetro Rojo)
+* Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
+* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
+
+### **Ataque de Reloj**
+* Reducido el brillo en un 35%
 
 ### **Engranaje**
+* Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
+* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
 
 ### **Aguja**
+* Agregado Animación de Stun (El enemigo se queda estático durante 2 segundos)
+* Agregado Efecto de partículas de Stun (Textura: M_StunParticle)
 
 ### **Kronii**
 *Agregado animación de movimiento
 *Agregado animación de ataque
+*Agregado Propiedad: Inmunidad al Stun (Este enemigo no se queda estático tras recibir un Stun)
